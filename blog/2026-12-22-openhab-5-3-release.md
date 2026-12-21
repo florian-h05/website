@@ -149,7 +149,17 @@ TODO
 
 ## Main UI Enhancements
 
-TODO
+### Advanced List Filtering for adminstrators
+
+List filtering now supports tokenized key:value fields and boolean conditions (AND, OR).
+For example, you can filter the Items list with type:contact AND is:editable, or the Things list with binding:astro AND status:offline.
+The filter dialog is now built directly into the search bar and persists throughout your session.
+In addition, the Log Viewer now includes this advanced filtering alongside a modernized look and feel.
+
+### Dynamic Embedded SVG extended to support all oh-image and oh-image-card
+
+Dynamic Embedded SVGs, where SVG elements dynamically update based on item states, were previously limited to background SVGs in oh-canvas-layout and oh-plan pages.(https://www.openhab.org/docs/ui/layout-pages-fixed.html#interactive-svg-backgrounds)
+Now, any oh-image or oh-image-card component can render a dynamic SVG, allowing individual SVG elements to bind their visual properties and interactive actions directly to openHAB items and actions.
 
 ### TODO: Main UI Feature
 
