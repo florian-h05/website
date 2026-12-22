@@ -316,7 +316,7 @@ Please report any problems you find [on GitHub](https://github.com/openhab/openh
 _Kai Kreuzer ([@kaikreuzer](https://github.com/kaikreuzer)), openHAB Maintainer_
 
 Security has been a major focus of this release, and it is the best reason to upgrade soon:
-openHAB 5.3 resolves 26 security advisories, four of them rated critical.
+openHAB 5.3 resolves 27 security advisories, five of them rated critical.
 Most of these issues can only be exploited by someone who can already reach your openHAB instance over the network, but with the default settings many of them do not require a login.
 
 The critical ones are:
@@ -325,6 +325,7 @@ The critical ones are:
 - **User accounts:** under certain conditions, openHAB could offer the creation of a new administrator account although users already existed.
 - **Audio streams:** rules that pass on stream URLs from Items or play remote playlists could be abused to read local files.
 - **Shelly Manager:** it could be used to send requests to other hosts. It now also requires an administrator login.
+- **IP Camera binding:** anyone who could reach openHAB could send it manipulated camera events to read local files or send requests to other hosts. It now only accepts events from the camera itself or from addresses in its `ipWhitelist`.
 
 Further fixes keep passwords and other admin-only data away from regular users, prevent scripts hidden in icons, images or device names from being executed, and stop single requests from bringing down the whole system.
 You can find all details in the security advisories for [openHAB Core](https://github.com/openhab/openhab-core/security/advisories), the [add-ons](https://github.com/openhab/openhab-addons/security/advisories) and the [UIs](https://github.com/openhab/openhab-webui/security/advisories).
@@ -353,7 +354,7 @@ These fixes are only available in openHAB 5.3.
 openHAB 4.x is no longer maintained, so if you are still using it, we strongly recommend that you upgrade now.
 And as always: [never expose your openHAB instance directly to the Internet](/docs/installation/security.html).
 
-A big thank you to everyone who reported issues responsibly: [@thaidn](https://github.com/thaidn) (Calif.io), [@mappygrid](https://github.com/mappygrid), [@cooliscool](https://github.com/cooliscool), and researchers from FH Aachen and Stanford University.
+A big thank you to everyone who reported issues responsibly: [@thaidn](https://github.com/thaidn) (Calif.io), [@mappygrid](https://github.com/mappygrid), [@cooliscool](https://github.com/cooliscool), [@kta1kri](https://github.com/kta1kri), and researchers from FH Aachen and Stanford University.
 Many of the other issues were discovered by Anthropic's OSS Scanner.
 
 ## Core Runtime Enhancements
